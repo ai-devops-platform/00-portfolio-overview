@@ -42,6 +42,21 @@ This portfolio is built around four core principles:
 4. **AI to reduce operational toil**  
    Use GenAI to shorten debugging, incident response, and testing cycles.
 
+
+| Capability             | Tools                        | Repo                               |
+| ---------------------- | ---------------------------- | ---------------------------------- |
+| CI/CD & GitOps         | Jenkins, ArgoCD              | `01-gitops-kubernetes`             |
+| Kubernetes Platform    | EKS / RKE2                   | `02-platform-engineering-idp`      |
+| IDP                    | Backstage / Templates        | `02-platform-engineering-idp`      |
+| Observability & SRE    | Prometheus, Grafana, Loki    | `03-observability-sre`             |
+| DevSecOps              | Trivy, Vault, OPA            | `04-devsecops`                     |
+| FinOps                 | Kubecost                     | `05-finops-cost-optimization`      |
+| Release Engineering    | Argo Rollouts, Flagger       | `06-release-engineering`           |
+| AI DevOps              | LLM + RAG                    | `07-ai-devops`                     |
+| Cloud Architecture     | Terraform, Multi-env design  | `08-cloud-architecture`            |
+| Architecture Decisions | ADRs                         | `09-architecture-decision-records` |
+| Interview Scenarios    | Test cases & troubleshooting | `10-interview-ready-examples`      |
+
 ---
 
 ## 🗂️ Portfolio Structure
